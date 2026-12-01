@@ -15,7 +15,7 @@ A modular command-line application built with python and SQLite for managing per
 
 ## Tech Stack 
 
-* **Lanuage: ** Python 3.x
+* **Language: ** Python 3.x
 * **Database: ** SQLite 3 ('sqlite3')
 * **Libraries Used:** 'sys', 'csv' (Standard Library)
 
